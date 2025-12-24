@@ -1,0 +1,66 @@
+/* This matches the dark theme and red glow from your screenshot */
+:root {
+    --primary: #ff4d4d; 
+    --bg-dark: #0f0f0f;
+    --glass: rgba(255, 255, 255, 0.05);
+}
+
+body {
+    background-color: var(--bg-dark);
+    /* Dark gradient background */
+    background: radial-gradient(circle at top right, #1a1a1a, #000);
+    color: white;
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    min-height: 100vh;
+}
+
+/* The Glass Navigation Bar at the top */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    background: var(--glass);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+/* The Hero Section (Profile pic and Name) */
+.hero {
+    padding: 100px 10%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.profile-img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    border: 3px solid var(--primary);
+    box-shadow: 0 0 25px rgba(255, 77, 77, 0.4);
+    margin-bottom: 20px;
+}
+
+.status-badge {
+    color: var(--primary);
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-size: 4rem;
+    margin: 0;
+    font-weight: 700;
+}
+
+.highlight {
+    color: var(--primary);
+}
+
+p {
+    color: #888;
+    max-width: 600px;
+    line-height: 1.6;
+}
